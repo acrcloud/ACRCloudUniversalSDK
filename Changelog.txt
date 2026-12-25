@@ -1,4 +1,7 @@
 version 1.3.35
+- Optimize LINE IN quality.
+
+version 1.3.35
 - fix session total timeout.
 
 version 1.3.34
